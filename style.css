@@ -7,4 +7,107 @@
         background-color: rgb(0, 0, 0);
         color: rgba(0, 60, 255, 0.534);
     }
-    p{font-size: 16px;}
+    p{font-size: 36px;}
+    /*alieacion de textos*/
+    #articulo1{
+        text-align: center;
+        /*puede tener los sig.valores auto left,right,cenyer justify
+            tambien existen otros atributos para alinear
+              - text-align
+              - text-align-last
+              - vertical-align
+              - direccion
+              -unicode-dibi  */
+    }
+    /* Decoracion de textos */
+    #articulo1Titulo{
+        /*
+        - text-decoration-line
+        - text-decoration-color
+        - text-decoration-style
+        - text-decoration-thickness
+        */
+        text-decoration-line: underline;
+         /* solid,double,dotte,dashed,wavy*/
+        /* underline overline line-though*/
+        text-decoration-color: brown;
+        text-decoration-style: wavy;
+        text-decoration-thickness: 5px;
+       
+        
+    }
+    #articulo1Detalles{
+        text-decoration: underline wavy rgb(189, 4, 4);
+        font-weight: lighter;
+        
+    }
+    /* transformaciones de tecto*/
+    #articulo2Detalle{
+        text-transform: uppercase;
+        /* none, lowecase, uppercase, capitañize*/
+         font-weight: bold;
+    }
+    /* Espaciados de textos*/
+    #articulo3Detalle{
+        text-indent: 50px;
+        letter-spacing: 20px;
+        line-break: 2.0;
+        white-space: normal;
+        /*white-space: pre-wrap:*/
+         font-weight: 800; /* 400 es el normal y 900 es el bold*/
+    }
+    /*sombras en los textos*/
+    #articulo2Titulo{
+        color: white;
+        text-shadow: 3px 3px 4px rgb(0, 0, 0);
+        letter-spacing: 10px;
+        /*Fuentes en css*/
+        font-family:"Kalnia Glaze";
+        /*font-size (xx-small,small,medium,large,x-large,xx-large)
+        se puede especificar los tmaños en: px,em,rem,%,vw,smaller and larger;
+        */
+        font-size: 4em; /* 1em=16px & 1rem=16px*/
+    }
+    #articulosSeccion{
+        /*border: solid 1px black;
+        padding: 10px;
+        background-color: rgb(245, 114, 54);*/
+        
+    }
+
+    #articulo1, #articulo2, #articulo3 {
+        border: solid 1px rgb(0, 0, 0);
+        background-color: rgb(255, 72, 0);
+        margin: 10px;
+       
+    }
+
+    #articulo1{
+        background-color: rgb(252, 182, 98);
+        padding: 10px;
+         border-left: inset 30px rgb(241, 102, 67);
+          margin: 10px;
+    }
+
+     #articulo2{
+        background-color:rgb(252, 160, 40);
+        padding: 10px;
+        border-top: inset rgb(241, 72, 42);
+         margin: 10px;
+    }
+
+     #articulo3{
+        background-color: rgb(255, 123, 0);
+        padding: 10px;
+        border-bottom: dashed 10px rgb(255, 117, 75);
+        margin: 10px;
+    /*estilos de bordes
+    border-style
+    dotted,dashed,solid,
+    double,goove,ridge,
+    inset,outset,none hidden*/
+       border-bottom: dashed 10px blue;
+    }
+   
+    
+ 
